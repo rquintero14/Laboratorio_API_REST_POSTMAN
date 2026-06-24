@@ -1,0 +1,14 @@
+{
+    "name": "alveo_quintero/lab_api_rest",
+    "description": "Laboratorio de API CRUD con JWT y seguridad PHP",
+    "type": "project",
+    "require": {
+        "firebase/php-jwt": "^7.1"
+    },
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "AlveoQuintero\\LabApiRest\\": "src/"
+        }
+    }
+}
